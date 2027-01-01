@@ -62,6 +62,7 @@ Investigation Status
 Network findings and malware hash have been verified. SMTP message body decoding is pending to confirm the stolen information.
 
 Conclusion
+
 This investigation demonstrates the use of network forensic tools to identify suspicious executable downloads, investigate outbound SMTP traffic, and document potential malware-related activity.
 
 
