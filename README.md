@@ -66,4 +66,4 @@ This investigation demonstrates the use of network forensic tools to identify su
 
 
 
-**Note:** This is a cybersecurity lab investigation and not a real-world incident response engagement.
+
